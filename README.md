@@ -35,6 +35,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/zh/) · [Read in English](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/slides/) ([sources](books/finch-zero-runs/slides/)) · [Videos](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/films/) ([sources](books/finch-zero-runs/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/finch-zero-runs/mathesis-materials.json).
