@@ -33,15 +33,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/finch-zero-runs/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24408307-extending-finch-s-zero-run-analysis-nonattainment-and-a-corrected-capture/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/zh/) · [Read in English](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24408307-extending-finch-s-zero-run-analysis-nonattainment-and-a-corrected-capture/finch-zero-runs/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24408307-extending-finch-s-zero-run-analysis-nonattainment-and-a-corrected-capture/finch-zero-runs/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/slides/) ([sources](books/finch-zero-runs/slides/)) · [Videos](https://papers.trureturing.org/finch-zero-runs/finch-zero-runs/films/) ([sources](books/finch-zero-runs/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24408307-extending-finch-s-zero-run-analysis-nonattainment-and-a-corrected-capture/finch-zero-runs/slides/) ([sources](books/finch-zero-runs/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24408307-extending-finch-s-zero-run-analysis-nonattainment-and-a-corrected-capture/finch-zero-runs/films/) ([sources](books/finch-zero-runs/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/finch-zero-runs/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24408307-extending-finch-s-zero-run-analysis-nonattainment-and-a-corrected-capture/mathesis-materials.json).
 
 ## Book and formalization
 
